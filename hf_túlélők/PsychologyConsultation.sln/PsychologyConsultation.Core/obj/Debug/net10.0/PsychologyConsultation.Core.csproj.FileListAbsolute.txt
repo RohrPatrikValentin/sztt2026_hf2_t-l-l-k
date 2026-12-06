@@ -1,0 +1,12 @@
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\bin\Debug\net10.0\PsychologyConsultation.Core.deps.json
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\bin\Debug\net10.0\PsychologyConsultation.Core.dll
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\bin\Debug\net10.0\PsychologyConsultation.Core.pdb
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\PsychologyConsultation.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\PsychologyConsultation.Core.AssemblyInfoInputs.cache
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\PsychologyConsultation.Core.AssemblyInfo.cs
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\PsychologyConsultation.Core.csproj.CoreCompileInputs.cache
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\PsychologyConsultation.Core.dll
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\refint\PsychologyConsultation.Core.dll
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\PsychologyConsultation.Core.pdb
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\ref\PsychologyConsultation.Core.dll
+C:\Users\Patrik\Desktop\EGYETEM\SZTT\hf_alfa\PsychologyConsultation.sln\PsychologyConsultation.sln\PsychologyConsultation.Core\obj\Debug\net10.0\Psycholo.5BAC306D.Up2Date

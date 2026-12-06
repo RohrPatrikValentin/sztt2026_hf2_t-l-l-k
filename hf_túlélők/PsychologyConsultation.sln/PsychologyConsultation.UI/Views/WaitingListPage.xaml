@@ -1,0 +1,141 @@
+<Page
+    x:Class="PsychologyConsultation.UI.Views.WaitingListPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="16" RowSpacing="16">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="12">
+
+            <TextBlock
+                Text="Várólistára jelentkezés"
+                FontSize="24"
+                FontWeight="SemiBold"/>
+
+            <StackPanel Orientation="Horizontal" Spacing="12">
+
+                <ComboBox
+                    Header="Pszichológus"
+                    Width="200"
+                    PlaceholderText="Bármelyik"
+                    ItemsSource="{Binding Psychologists}"
+                    SelectedItem="{Binding SelectedPsychologist, Mode=TwoWay}"
+                    DisplayMemberPath="Name"/>
+
+                <ComboBox
+                    Header="Szakterület"
+                    Width="200"
+                    PlaceholderText="Bármelyik"
+                    ItemsSource="{Binding Specializations}"
+                    SelectedItem="{Binding SelectedSpecialization, Mode=TwoWay}"
+                    DisplayMemberPath="Name"/>
+
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="12">
+
+                <CalendarDatePicker
+                    Header="Kezdődátum"
+                    MinDate="{Binding MinDate}"
+                    Date="{Binding PreferredStartDate, Mode=TwoWay}"
+                    DateFormat="{}{year.full}.{month.integer(2)}.{day.integer(2)}"/>
+
+                <CalendarDatePicker
+                    Header="Záródátum"
+                    MinDate="{Binding MinDate}"
+                    Date="{Binding PreferredEndDate, Mode=TwoWay}"
+                    DateFormat="{}{year.full}.{month.integer(2)}.{day.integer(2)}"/>
+
+            </StackPanel>
+
+            <Button
+                Content="Jelentkezés a várólistára"
+                Command="{Binding JoinCommand}"
+                Style="{StaticResource AccentButtonStyle}"/>
+
+        </StackPanel>
+
+        <TextBlock
+            Grid.Row="1"
+            Text="Saját várólistás jelentkezéseim"
+            FontSize="22"
+            FontWeight="SemiBold"/>
+
+        <ListView
+            Grid.Row="2"
+            ItemsSource="{Binding Entries}"
+            SelectedItem="{Binding SelectedEntry, Mode=TwoWay}"
+            SelectionMode="Single">
+
+            <ListView.ItemTemplate>
+
+                <DataTemplate>
+
+                    <StackPanel Padding="8" Spacing="6">
+
+                        <TextBlock
+                            Text="{Binding IdentificationNumber}"
+                            FontWeight="SemiBold"/>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Pszichológus:"/>
+                            <TextBlock Text="{Binding Psychologist.Name}"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Szakterület:"/>
+                            <TextBlock Text="{Binding Specialization.Name}"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Kezdődátum:"/>
+                            <TextBlock Text="{Binding PreferredStartDate}"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Záródátum:"/>
+                            <TextBlock Text="{Binding PreferredEndDate}"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Jelentkezés dátuma:"/>
+                            <TextBlock Text="{Binding CreatedAt}"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Állapot:"/>
+                            <TextBlock
+                                Text="{Binding Status}"
+                                FontWeight="SemiBold"/>
+                        </StackPanel>
+
+                    </StackPanel>
+
+                </DataTemplate>
+
+            </ListView.ItemTemplate>
+
+        </ListView>
+
+        <StackPanel Grid.Row="3" Spacing="12">
+
+            <TextBlock
+                Text="{Binding Message}"
+                TextWrapping="Wrap"/>
+
+            <Button
+                Content="Kiválasztott jelentkezés törlése"
+                Command="{Binding CancelCommand}"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</Page>

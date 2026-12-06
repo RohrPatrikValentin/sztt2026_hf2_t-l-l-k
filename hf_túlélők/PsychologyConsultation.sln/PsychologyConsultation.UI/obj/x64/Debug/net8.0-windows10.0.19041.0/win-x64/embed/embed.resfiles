@@ -1,0 +1,12 @@
+App.xbf
+MainWindow.xbf
+Views\LoginPage.xbf
+Views\ManagePsychologistsPage.xbf
+Views\ManageSpecializationsPage.xbf
+Views\MyBookingsPage.xbf
+Views\PsychologistConsultationsPage.xbf
+Views\PsychologistTimeSlotsPage.xbf
+Views\SearchTimeSlotsPage.xbf
+Views\ShellPage.xbf
+Views\StatisticsPage.xbf
+Views\WaitingListPage.xbf

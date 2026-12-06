@@ -1,0 +1,113 @@
+﻿<Page
+    x:Class="PsychologyConsultation.UI.Views.ManageSpecializationsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="16" RowSpacing="16" ColumnSpacing="24">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock
+            Grid.ColumnSpan="2"
+            Text="Szakterületek kezelése"
+            FontSize="24"
+            FontWeight="SemiBold"/>
+
+        <ListView
+            Grid.Row="1"
+            Grid.Column="0"
+            ItemsSource="{Binding Specializations}"
+            SelectedItem="{Binding SelectedSpecialization, Mode=TwoWay}"
+            SelectionMode="Single">
+
+            <ListView.ItemTemplate>
+                <DataTemplate>
+
+                    <StackPanel Padding="8" Spacing="8">
+
+                        <TextBlock
+                            Text="{Binding Name}"
+                            FontSize="18"
+                            FontWeight="SemiBold"
+                            TextWrapping="Wrap"/>
+
+                        <TextBlock
+                            Text="{Binding Description}"
+                            TextWrapping="Wrap"/>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Aktív:"/>
+                            <TextBlock Text="{Binding Active}"/>
+                        </StackPanel>
+
+                    </StackPanel>
+
+                </DataTemplate>
+            </ListView.ItemTemplate>
+
+        </ListView>
+
+        <ScrollViewer Grid.Row="1" Grid.Column="1">
+
+            <StackPanel Spacing="12">
+
+                <TextBlock
+                    Text="Szakterület adatai"
+                    FontSize="20"
+                    FontWeight="SemiBold"/>
+
+                <TextBox
+                    Header="Megnevezés"
+                    Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <TextBox
+                    Header="Leírás"
+                    AcceptsReturn="True"
+                    TextWrapping="Wrap"
+                    MinHeight="100"
+                    Text="{Binding Description, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <Button
+                    Content="Létrehozás"
+                    Command="{Binding CreateCommand}"
+                    Style="{StaticResource AccentButtonStyle}"/>
+
+                <Button
+                    Content="Módosítás"
+                    Command="{Binding UpdateCommand}"/>
+
+                <Button
+                    Content="Inaktiválás"
+                    Command="{Binding DeactivateCommand}"/>
+
+                <Button
+                    Content="Mezők ürítése"
+                    Command="{Binding ClearCommand}"/>
+
+                <Button
+                    Content="Frissítés"
+                    Command="{Binding RefreshCommand}"/>
+
+            </StackPanel>
+
+        </ScrollViewer>
+
+        <TextBlock
+            Grid.Row="2"
+            Grid.ColumnSpan="2"
+            Text="{Binding Message}"
+            TextWrapping="Wrap"/>
+
+    </Grid>
+
+</Page>
+

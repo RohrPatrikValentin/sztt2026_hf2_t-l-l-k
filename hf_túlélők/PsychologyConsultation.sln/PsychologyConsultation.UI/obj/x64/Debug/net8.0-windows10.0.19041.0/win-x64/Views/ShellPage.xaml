@@ -1,0 +1,60 @@
+﻿<Page
+    x:Class="PsychologyConsultation.UI.Views.ShellPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <NavigationView x:ConnectionId='2'
+        x:Name="NavigationMenu"
+        PaneDisplayMode="Left"
+        IsSettingsVisible="False"
+        IsBackButtonVisible="Collapsed"
+                                                          >
+
+        <NavigationView.PaneHeader>
+
+            <TextBlock
+                Text="Psychology Consultation"
+                FontSize="16"
+                FontWeight="SemiBold"
+                Margin="12"/>
+
+        </NavigationView.PaneHeader>
+
+        <NavigationView.FooterMenuItems>
+
+            <NavigationViewItem
+                Content="Kijelentkezés"
+                Tag="Logout"
+                Icon="LeaveChat"/>
+
+        </NavigationView.FooterMenuItems>
+
+        <Grid Padding="24" RowSpacing="12">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock x:ConnectionId='3'
+        Grid.Row="0"
+        x:Name="WelcomeText"
+        FontSize="28"
+        FontWeight="SemiBold"/>
+
+            <TextBlock x:ConnectionId='4'
+        Grid.Row="1"
+        x:Name="PageTitle"
+        FontSize="20"/>
+
+            <Frame x:ConnectionId='5'
+        Grid.Row="2"
+        x:Name="ContentFrame"/>
+
+        </Grid> 
+
+    </NavigationView>
+
+</Page>
+

@@ -1,0 +1,110 @@
+{
+  "specializations": [
+    {
+      "specId": "SPEC01",
+      "name": "Kognitív viselkedésterápia",
+      "description": "Szorongásos és depressziós zavarok kezelése",
+      "active": true
+    },
+    {
+      "specId": "SPEC02",
+      "name": "Család- és párterápia",
+      "description": "Kapcsolati és családi konfliktusok rendezése",
+      "active": true
+    }
+  ],
+  "psychologists": [
+    {
+      "psychologistId": "PSY01",
+      "name": "Dr. Szabó Ilona",
+      "email": "szabo.ilona@praxis.hu",
+      "specializationIds": [
+        "SPEC01",
+        "SPEC02"
+      ],
+      "active": true
+    }
+  ],
+  "clients": [
+    {
+      "clientId": "CLI01",
+      "name": "Horváth Tamás",
+      "email": "tamas.horvath@example.com",
+      "phone": "+36301234567"
+    },
+    {
+      "clientId": "CLI02",
+      "name": "Kiss Anna",
+      "email": "anna.kiss@example.com",
+      "phone": "+36307654321"
+    },
+    {
+      "clientId": "CLI03",
+      "name": "Nagy Péter",
+      "email": "peter.nagy@example.com",
+      "phone": "+36309876543"
+    }
+  ],
+  "timeSlots": [
+    {
+      "slotId": "SLOT101",
+      "psychologistId": "PSY01",
+      "specializationId": "SPEC01",
+      "startTime": "2026-11-10T10:00:00",
+      "durationMinutes": 50,
+      "type": "personal",
+      "price": 18000
+    },
+    {
+      "slotId": "SLOT102",
+      "psychologistId": "PSY01",
+      "specializationId": "SPEC01",
+      "startTime": "2026-12-03T10:00:00",
+      "durationMinutes": 50,
+      "type": "personal",
+      "price": 18000
+    },
+    {
+      "slotId": "SLOT103",
+      "psychologistId": "PSY01",
+      "specializationId": "SPEC02",
+      "startTime": "2026-12-03T14:00:00",
+      "durationMinutes": 50,
+      "type": "personal",
+      "price": 20000
+    },
+    {
+      "slotId": "SLOT104",
+      "psychologistId": "PSY01",
+      "specializationId": "SPEC01",
+      "startTime": "2026-12-04T12:00:00",
+      "durationMinutes": 50,
+      "type": "personal",
+      "price": 18000
+    }
+  ],
+  "bookings": [
+    {
+      "bookingId": "BOOK501",
+      "slotId": "SLOT101",
+      "clientId": "CLI01",
+      "bookedAt": "2026-10-22T14:00:00",
+      "bookedPrice": 18000,
+      "status": "confirmed",
+      "cancelledAt": null,
+      "cancelledWithinFreeWindow": null
+    }
+  ],
+  "waitingList": [
+    {
+      "waitId": "WAIT01",
+      "clientId": "CLI01",
+      "psychologistId": "PSY01",
+      "specializationId": null,
+      "preferredStartDate": "2026-11-01",
+      "preferredEndDate": "2026-11-15",
+      "createdAt": "2026-10-20T09:30:00",
+      "status": "active"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+<Page
+    x:Class="PsychologyConsultation.UI.Views.PsychologistTimeSlotsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="16" RowSpacing="16" ColumnSpacing="24">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Új idősáv létrehozása -->
+
+        <ScrollViewer Grid.Column="0">
+
+            <StackPanel Spacing="12">
+
+                <TextBlock
+                    Text="Új konzultációs idősáv"
+                    FontSize="22"
+                    FontWeight="SemiBold"
+                    TextWrapping="Wrap"/>
+
+                <ComboBox
+                    Header="Szakterület"
+                    HorizontalAlignment="Stretch"
+                    ItemsSource="{Binding Specializations}"
+                    SelectedItem="{Binding SelectedSpecialization, Mode=TwoWay}"
+                    DisplayMemberPath="Name"/>
+
+                <CalendarDatePicker
+                    Header="Dátum"
+                    MinDate="{Binding MinDate}"
+                    Date="{Binding SelectedDate, Mode=TwoWay}"
+                    DateFormat="{}{year.full}.{month.integer(2)}.{day.integer(2)}"/>
+
+                <TimePicker
+                    Header="Kezdés"
+                    ClockIdentifier="24HourClock"
+                    Time="{Binding SelectedTime, Mode=TwoWay}"/>
+
+                <TextBox
+                    Header="Időtartam (perc)"
+                    Text="{Binding DurationMinutes, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <TextBox
+                    Header="Ár (Ft)"
+                    Text="{Binding Price, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+
+                <ComboBox
+                    Header="Konzultáció típusa"
+                    ItemsSource="{Binding ConsultationTypes}"
+                    SelectedItem="{Binding SelectedConsultationType, Mode=TwoWay}"
+                    HorizontalAlignment="Stretch"/>
+
+                <Button
+                    Content="Idősáv létrehozása"
+                    Command="{Binding CreateCommand}"
+                    Style="{StaticResource AccentButtonStyle}"/>
+
+            </StackPanel>
+
+        </ScrollViewer>
+
+        <!-- Saját idősávok és foglalások -->
+
+        <Grid Grid.Column="1" RowSpacing="12">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock
+                Text="Saját idősávjaim"
+                FontSize="22"
+                FontWeight="SemiBold"/>
+
+            <ListView
+                Grid.Row="1"
+                ItemsSource="{Binding TimeSlots}"
+                SelectedItem="{Binding SelectedTimeSlot, Mode=TwoWay}"
+                SelectionMode="Single">
+
+                <ListView.ItemContainerStyle>
+                    <Style TargetType="ListViewItem">
+                        <Setter
+                            Property="HorizontalContentAlignment"
+                            Value="Stretch"/>
+                    </Style>
+                </ListView.ItemContainerStyle>
+
+                <ListView.ItemTemplate>
+
+                    <DataTemplate>
+
+                        <Border
+                            Padding="12"
+                            CornerRadius="8"
+                            BorderThickness="1"
+                            BorderBrush="{ThemeResource ControlStrokeColorDefaultBrush}">
+
+                            <StackPanel Spacing="6">
+
+                                <TextBlock
+                                    Text="{Binding StartTimeText}"
+                                    FontSize="18"
+                                    FontWeight="SemiBold"/>
+
+                                <TextBlock
+                                    Text="{Binding Slot.Specialization.Name}"
+                                    TextWrapping="Wrap"/>
+
+                                <StackPanel
+                                    Orientation="Horizontal"
+                                    Spacing="6">
+
+                                    <TextBlock Text="Időtartam:"/>
+
+                                    <TextBlock
+                                        Text="{Binding Slot.DurationMinutes}"/>
+
+                                    <TextBlock Text="perc"/>
+
+                                </StackPanel>
+
+                                <StackPanel
+                                    Orientation="Horizontal"
+                                    Spacing="6">
+
+                                    <TextBlock Text="Ár:"/>
+
+                                    <TextBlock Text="{Binding Slot.Price}"/>
+
+                                    <TextBlock Text="Ft"/>
+
+                                </StackPanel>
+
+                                <TextBlock
+                                    Text="{Binding ConsultationTypeText}"/>
+
+                                <TextBlock
+                                    Text="{Binding ActiveText}"/>
+
+                                <TextBlock
+                                    Text="{Binding BookingState}"
+                                    FontWeight="SemiBold"/>
+
+                                <TextBlock
+                                    Text="{Binding BookingDetails}"
+                                    TextWrapping="Wrap"/>
+
+                            </StackPanel>
+
+                        </Border>
+
+                    </DataTemplate>
+
+                </ListView.ItemTemplate>
+
+            </ListView>
+
+            <StackPanel Grid.Row="2" Spacing="8">
+
+                <Button
+                    Content="Idősáv inaktiválása"
+                    Command="{Binding DeactivateCommand}"/>
+
+                <Button
+                    Content="Frissítés"
+                    Command="{Binding RefreshCommand}"/>
+
+            </StackPanel>
+
+        </Grid>
+
+        <TextBlock
+            Grid.Row="1"
+            Grid.ColumnSpan="2"
+            Text="{Binding Message}"
+            TextWrapping="Wrap"/>
+
+    </Grid>
+
+</Page>

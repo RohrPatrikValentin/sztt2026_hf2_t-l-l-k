@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PsychologyConsultation.UI (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "PsychologyConsultation.UI (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

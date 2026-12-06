@@ -1,0 +1,1509 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\data\\jsondataloadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\data\\jsondataloadertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\data\\datavalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\data\\datavalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\models\\timeslottests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\models\\timeslottests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\models\\bookingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\models\\bookingtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\performance\\performancetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\performance\\performancetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\data\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\data\\data.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\services\\waitinglistservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\services\\waitinglistservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\services\\timeslotservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\services\\timeslotservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\services\\statisticsservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\services\\statisticsservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\services\\bookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\services\\bookingservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\services\\adminservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\services\\adminservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\models\\waitinglistentrytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\models\\waitinglistentrytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\testhelpers\\testassert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\testhelpers\\testassert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\specialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\specialization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\waitinglistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\waitinglistentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\psychologist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\psychologist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.tests\\testhelpers\\testcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D3CA2F53-D624-509D-D0E6-A7E1E7B4C760}|PsychologyConsultation.Tests\\PsychologyConsultation.Tests.csproj|solutionrelative:psychologyconsultation.tests\\testhelpers\\testcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\ibookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\psychologisttimeslotspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\psychologisttimeslotspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\psychologisttimeslotsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\psychologisttimeslotsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\bookingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\shellpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\shellpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\statisticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\statisticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\statisticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\statisticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\statisticsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\managepsychologistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\managepsychologistspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\managepsychologistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\managepsychologistspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\managepsychologistsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\managepsychologistsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\managespecializationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\managespecializationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\managespecializationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\managespecializationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\managespecializationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\managespecializationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\applicationcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\psychologistconsultationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\psychologistconsultationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\psychologistconsultationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\psychologistconsultationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\psychologistconsultationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\psychologistconsultationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\shellpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\shellpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\psychologisttimeslotspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\psychologisttimeslotspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\waitinglistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\waitinglistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\waitinglistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\waitinglistpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\waitinglistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\waitinglistpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\iwaitinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\iwaitinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\mybookingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\mybookingspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\mybookingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\mybookingspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\searchtimeslotspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\searchtimeslotspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\mybookingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\mybookingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\searchtimeslotsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\searchtimeslotsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\searchtimeslotspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\searchtimeslotspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.ui\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F56AEFF4-5074-E6CD-D722-8C4EA0C830C8}|PsychologyConsultation.UI\\PsychologyConsultation.UI.csproj|solutionrelative:psychologyconsultation.ui\\viewmodels\\viewmodelbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\applicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\applicationfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\applicationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\applicationdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\statisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\statisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\istatisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\istatisticsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\statistics\\specializationpopularity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\statistics\\specializationpopularity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\models\\statistics\\psychologistutilization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\models\\statistics\\psychologistutilization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\waitinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\waitinglistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\enums\\waitingliststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\enums\\waitingliststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\timeslotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\timeslotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\itimeslotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\itimeslotservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\repositories\\repositorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\repositories\\repositorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\specializationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\specializationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\services\\psychologistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\services\\psychologistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\ipsychologistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\ipsychologistservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\ispecializationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\ispecializationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\execptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\execptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\datavalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\datavalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\timeslotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\timeslotdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\repositories\\inmemoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\repositories\\inmemoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\idatavalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\idatavalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\interfaces\\idataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\interfaces\\idataloader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\execptions\\dataloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\execptions\\dataloadexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\applicationdatadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\applicationdatadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\waitinglistentrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\waitinglistentrydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\specializationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\specializationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\psychologistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\psychologistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\data\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\data\\dtos\\bookingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\enums\\bookingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\enums\\bookingstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|c:\\users\\patrik\\downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\psychologyconsultation.sln\\psychologyconsultation.core\\enums\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{88D6A430-79F0-91E8-C53F-848B1B74600C}|PsychologyConsultation.Core\\PsychologyConsultation.Core.csproj|solutionrelative:psychologyconsultation.core\\enums\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\AdminServiceTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Services\\AdminServiceTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\AdminServiceTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Services\\AdminServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:14.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataValidatorTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Data\\DataValidatorTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Data\\DataValidatorTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Data\\DataValidatorTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Data\\DataValidatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:17:59.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JsonDataLoaderTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Data\\JsonDataLoaderTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Data\\JsonDataLoaderTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Data\\JsonDataLoaderTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Data\\JsonDataLoaderTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:01.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TimeSlotServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\TimeSlotServiceTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Services\\TimeSlotServiceTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\TimeSlotServiceTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Services\\TimeSlotServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:17.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatisticsServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\StatisticsServiceTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Services\\StatisticsServiceTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\StatisticsServiceTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Services\\StatisticsServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:17.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WaitingListServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\WaitingListServiceTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Services\\WaitingListServiceTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\WaitingListServiceTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Services\\WaitingListServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:18.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PerformanceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Performance\\PerformanceTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Performance\\PerformanceTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Performance\\PerformanceTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Performance\\PerformanceTests.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA7wDIAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:20:26.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "WaitingListEntryTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Models\\WaitingListEntryTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Models\\WaitingListEntryTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Models\\WaitingListEntryTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Models\\WaitingListEntryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:23:36.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TimeSlotTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Models\\TimeSlotTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Models\\TimeSlotTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Models\\TimeSlotTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Models\\TimeSlotTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:23:16.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookingTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Models\\BookingTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Models\\BookingTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Models\\BookingTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Models\\BookingTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:22:55.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TestAssert.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\TestHelpers\\TestAssert.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\TestHelpers\\TestAssert.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\TestHelpers\\TestAssert.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\TestHelpers\\TestAssert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:18.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "data.json",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Data\\data.json",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Data\\data.json",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Data\\data.json",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Data\\data.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T21:19:42.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BookingServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\BookingServiceTests.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\Services\\BookingServiceTests.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\Services\\BookingServiceTests.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\Services\\BookingServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:15.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "WaitingListEntry.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\WaitingListEntry.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\WaitingListEntry.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\WaitingListEntry.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\WaitingListEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:18:27.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Specialization.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Specialization.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Specialization.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Specialization.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Specialization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:43:02.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Booking.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:18:05.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Client.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:57:13.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Psychologist.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Psychologist.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Psychologist.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Psychologist.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Psychologist.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:42:57.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TestContext.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\TestHelpers\\TestContext.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Tests\\TestHelpers\\TestContext.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Tests\\TestHelpers\\TestContext.cs",
+              "RelativeToolTip": "PsychologyConsultation.Tests\\TestHelpers\\TestContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T18:18:19.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Person.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Person.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Person.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:35:08.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IBookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IBookingService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IBookingService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IBookingService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IBookingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:54:02.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "TimeSlot.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\TimeSlot.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\TimeSlot.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\TimeSlot.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\TimeSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:17:54.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PsychologistTimeSlotsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAwL8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T21:57:53.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PsychologistTimeSlotsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\PsychologistTimeSlotsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\PsychologistTimeSlotsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\PsychologistTimeSlotsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\PsychologistTimeSlotsViewModel.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAYwPIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T21:57:24.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\BookingService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\BookingService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\BookingService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\BookingService.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAgwAQBAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:54:30.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ShellPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ShellPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\ShellPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ShellPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\ShellPage.xaml.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAwJAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:23:09.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "StatisticsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\StatisticsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\StatisticsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\StatisticsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\StatisticsPage.xaml",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAYwMgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T22:42:25.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ManagePsychologistsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAYwJgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T22:30:39.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StatisticsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\StatisticsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\StatisticsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\StatisticsViewModel.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:42:01.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StatisticsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\StatisticsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\StatisticsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\StatisticsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\StatisticsPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:42:32.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ManagePsychologistsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\ManagePsychologistsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:30:51.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ManagePsychologistsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\ManagePsychologistsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\ManagePsychologistsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\ManagePsychologistsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\ManagePsychologistsViewModel.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAYwPMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:29:54.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ManageSpecializationsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:29:20.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ManageSpecializationsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\ManageSpecializationsPage.xaml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAYwG8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T22:28:57.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ManageSpecializationsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\ManageSpecializationsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\ManageSpecializationsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\ManageSpecializationsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\ManageSpecializationsViewModel.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAYwJ8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:28:02.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PsychologistConsultationsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:04:37.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PsychologistConsultationsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\PsychologistConsultationsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\PsychologistConsultationsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\PsychologistConsultationsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\PsychologistConsultationsViewModel.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T22:03:49.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ApplicationContext.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\ApplicationContext.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\ApplicationContext.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\ApplicationContext.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\ApplicationContext.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:10:26.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\SessionService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\SessionService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\SessionService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAjwEMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:44:40.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "PsychologistConsultationsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\PsychologistConsultationsPage.xaml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwHQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-03T22:04:14.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ShellPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ShellPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\ShellPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\ShellPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\ShellPage.xaml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T21:22:58.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "PsychologistTimeSlotsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\PsychologistTimeSlotsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T21:58:15.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "WaitingListPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\WaitingListPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\WaitingListPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\WaitingListPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\WaitingListPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:54:05.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "WaitingListPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\WaitingListPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\WaitingListPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\WaitingListPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\WaitingListPage.xaml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAYwHwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T22:53:55.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "WaitingListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\WaitingListViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\WaitingListViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\WaitingListViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\WaitingListViewModel.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAswEkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:53:22.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MyBookingsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml",
+              "ViewState": "AgIAADoAAAAAAAAAAAAnwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T22:11:54.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "MyBookingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\MyBookingsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\MyBookingsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\MyBookingsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\MyBookingsViewModel.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAgwGcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:11:29.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IWaitingListService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IWaitingListService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IWaitingListService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IWaitingListService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IWaitingListService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:00:00.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "MyBookingsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\MyBookingsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T22:12:03.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "SearchTimeSlotsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAwCcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T21:29:58.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "SearchTimeSlotsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\SearchTimeSlotsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:30:08.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswCQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T21:22:27.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\MainWindow.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\MainWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T21:21:22.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SearchTimeSlotsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\SearchTimeSlotsViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\SearchTimeSlotsViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\SearchTimeSlotsViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\SearchTimeSlotsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:29:34.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\App.xaml",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\App.xaml",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\App.xaml",
+              "RelativeToolTip": "PsychologyConsultation.UI\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-02T11:13:58.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\App.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:20:11.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAswJ4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:21:47.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:22:37.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:21:28.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Services\\NavigationService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Services\\NavigationService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Services\\NavigationService.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Services\\NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:21:12.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:14:49.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ViewModelBase.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\ViewModelBase.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.UI\\ViewModels\\ViewModelBase.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.UI\\ViewModels\\ViewModelBase.cs",
+              "RelativeToolTip": "PsychologyConsultation.UI\\ViewModels\\ViewModelBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:14:14.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ApplicationFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\ApplicationFactory.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\ApplicationFactory.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\ApplicationFactory.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\ApplicationFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:10:50.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ApplicationData.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\ApplicationData.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\ApplicationData.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\ApplicationData.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\ApplicationData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:30:27.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "StatisticsService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\StatisticsService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\StatisticsService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\StatisticsService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\StatisticsService.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAAAJgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:07:03.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "IStatisticsService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IStatisticsService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IStatisticsService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IStatisticsService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IStatisticsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:06:29.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "SpecializationPopularity.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Statistics\\SpecializationPopularity.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Statistics\\SpecializationPopularity.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Statistics\\SpecializationPopularity.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Statistics\\SpecializationPopularity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:05:02.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "PsychologistUtilization.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Statistics\\PsychologistUtilization.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Models\\Statistics\\PsychologistUtilization.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Models\\Statistics\\PsychologistUtilization.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Models\\Statistics\\PsychologistUtilization.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:04:54.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "WaitingListService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\WaitingListService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\WaitingListService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\WaitingListService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\WaitingListService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T21:00:45.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "RepositoryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Repositories\\RepositoryContext.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Repositories\\RepositoryContext.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Repositories\\RepositoryContext.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Repositories\\RepositoryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:43:35.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "PsychologistService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\PsychologistService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\PsychologistService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\PsychologistService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\PsychologistService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:46:41.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ITimeSlotService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\ITimeSlotService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\ITimeSlotService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\ITimeSlotService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\ITimeSlotService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:52:20.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "WaitingListStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Enums\\WaitingListStatus.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Enums\\WaitingListStatus.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Enums\\WaitingListStatus.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Enums\\WaitingListStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:19:34.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "TimeSlotService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\TimeSlotService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\TimeSlotService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\TimeSlotService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\TimeSlotService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:53:29.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "SpecializationService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\SpecializationService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Services\\SpecializationService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Services\\SpecializationService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Services\\SpecializationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:45:51.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "IPsychologistService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IPsychologistService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IPsychologistService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IPsychologistService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IPsychologistService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:46:13.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "ISpecializationService.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\ISpecializationService.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\ISpecializationService.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\ISpecializationService.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\ISpecializationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:45:32.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Execptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Execptions\\BusinessException.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Execptions\\BusinessException.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Execptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:42:54.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "DataValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DataValidator.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DataValidator.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DataValidator.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DataValidator.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAmwFEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:36:27.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "InMemoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Repositories\\InMemoryRepository.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Repositories\\InMemoryRepository.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Repositories\\InMemoryRepository.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Repositories\\InMemoryRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:36:47.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:36:37.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "TimeSlotDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\TimeSlotDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\TimeSlotDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\TimeSlotDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\TimeSlotDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:17:39.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "IDataValidator.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IDataValidator.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IDataValidator.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IDataValidator.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IDataValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:36:13.055Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "IDataLoader.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IDataLoader.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Interfaces\\IDataLoader.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Interfaces\\IDataLoader.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Interfaces\\IDataLoader.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:31:31.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "DataLoadException.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Execptions\\DataLoadException.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Execptions\\DataLoadException.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Execptions\\DataLoadException.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Execptions\\DataLoadException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T20:31:05.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "SpecializationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\SpecializationDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\SpecializationDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\SpecializationDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\SpecializationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:17:16.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\ClientDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\ClientDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\ClientDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:17:32.628Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "PsychologistDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\PsychologistDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\PsychologistDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\PsychologistDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\PsychologistDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:17:24.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "WaitingListEntryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\WaitingListEntryDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\WaitingListEntryDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\WaitingListEntryDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\WaitingListEntryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:17:54.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ApplicationDataDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\ApplicationDataDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\ApplicationDataDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\ApplicationDataDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\ApplicationDataDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:18:01.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "BookingDto.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\BookingDto.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Data\\DTOs\\BookingDto.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Data\\DTOs\\BookingDto.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Data\\DTOs\\BookingDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:17:47.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "BookingStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Enums\\BookingStatus.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Enums\\BookingStatus.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Enums\\BookingStatus.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Enums\\BookingStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:18:54.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Enums\\Role.cs",
+              "RelativeDocumentMoniker": "PsychologyConsultation.Core\\Enums\\Role.cs",
+              "ToolTip": "C:\\Users\\Patrik\\Downloads\\hf2_t\u00FAl\u00E9l\u0151k\\hf2_t\u00FAl\u00E9l\u0151k\\hf_t\u00FAl\u00E9l\u0151k\\PsychologyConsultation.sln\\PsychologyConsultation.Core\\Enums\\Role.cs",
+              "RelativeToolTip": "PsychologyConsultation.Core\\Enums\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:18:41.923Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

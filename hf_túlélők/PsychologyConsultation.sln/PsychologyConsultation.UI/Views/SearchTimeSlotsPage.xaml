@@ -1,0 +1,128 @@
+<Page
+    x:Class="PsychologyConsultation.UI.Views.SearchTimeSlotsPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="16" RowSpacing="16">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0" Spacing="12">
+
+            <TextBlock
+                Text="Elérhető konzultációk"
+                FontSize="24"
+                FontWeight="SemiBold"/>
+
+            <StackPanel Orientation="Horizontal" Spacing="12">
+
+                <ComboBox
+                    Header="Szakterület"
+                    PlaceholderText="Összes"
+                    Width="200"
+                    ItemsSource="{Binding Specializations}"
+                    SelectedItem="{Binding SelectedSpecialization, Mode=TwoWay}"
+                    DisplayMemberPath="Name"/>
+
+                <ComboBox
+                    Header="Pszichológus"
+                    PlaceholderText="Összes"
+                    Width="200"
+                    ItemsSource="{Binding Psychologists}"
+                    SelectedItem="{Binding SelectedPsychologist, Mode=TwoWay}"
+                    DisplayMemberPath="Name"/>
+
+                <CalendarDatePicker
+                    Header="Dátum"
+                    MinDate="{Binding MinDate}"
+                    Date="{Binding SelectedDate, Mode=TwoWay}"
+                    DateFormat="{}{year.full}.{month.integer(2)}.{day.integer(2)}"/>
+
+            </StackPanel>
+
+        </StackPanel>
+
+        <StackPanel
+            Grid.Row="1"
+            Orientation="Horizontal"
+            Spacing="12">
+
+            <Button
+                Content="Keresés"
+                Command="{Binding SearchCommand}"
+                Style="{StaticResource AccentButtonStyle}"/>
+
+            <Button
+                Content="Szűrők törlése"
+                Command="{Binding ClearFiltersCommand}"/>
+
+        </StackPanel>
+
+        <ListView
+            Grid.Row="2"
+            ItemsSource="{Binding TimeSlots}"
+            SelectedItem="{Binding SelectedTimeSlot, Mode=TwoWay}"
+            SelectionMode="Single">
+
+            <ListView.ItemTemplate>
+
+                <DataTemplate>
+
+                    <StackPanel Padding="8" Spacing="5">
+
+                        <TextBlock
+                            Text="{Binding Psychologist.Name}"
+                            FontSize="18"
+                            FontWeight="SemiBold"/>
+
+                        <TextBlock
+                            Text="{Binding Specialization.Name}"/>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Kezdés:"/>
+                            <TextBlock Text="{Binding StartTime}"/>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="Időtartam:"/>
+                            <TextBlock Text="{Binding DurationMinutes}"/>
+                            <TextBlock Text="perc"/>
+                        </StackPanel>
+
+                        <TextBlock
+                            Text="{Binding ConsultationType}"/>
+
+                        <StackPanel Orientation="Horizontal" Spacing="8">
+                            <TextBlock Text="{Binding Price}"/>
+                            <TextBlock Text="Ft"/>
+                        </StackPanel>
+
+                    </StackPanel>
+
+                </DataTemplate>
+
+            </ListView.ItemTemplate>
+
+        </ListView>
+
+        <StackPanel Grid.Row="3" Spacing="12">
+
+            <TextBlock
+                Text="{Binding Message}"
+                TextWrapping="Wrap"/>
+
+            <Button
+                Content="Kiválasztott időpont lefoglalása"
+                Command="{Binding BookCommand}"
+                Style="{StaticResource AccentButtonStyle}"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</Page>

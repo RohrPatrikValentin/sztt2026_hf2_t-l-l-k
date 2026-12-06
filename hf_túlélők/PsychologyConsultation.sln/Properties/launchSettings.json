@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "PsychologyConsultation.sln (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "PsychologyConsultation.sln (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
